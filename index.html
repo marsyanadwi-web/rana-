@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hari Bahagiaku</title>
+<style>
+    body{
+        margin:0;
+        font-family:Arial, sans-serif;
+        background:linear-gradient(135deg,#ffd6e7,#d6ecff);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    .box{
+        background:white;
+        padding:30px;
+        border-radius:20px;
+        text-align:center;
+        box-shadow:0 10px 25px rgba(0,0,0,0.15);
+        width:320px;
+    }
+
+    h1{
+        color:#ff4f8b;
+        margin-bottom:20px;
+    }
+
+    p{
+        font-size:18px;
+        margin-bottom:25px;
+    }
+
+    button{
+        border:none;
+        padding:12px 25px;
+        margin:10px;
+        font-size:18px;
+        border-radius:12px;
+        cursor:pointer;
+        color:white;
+        transition:0.3s;
+    }
+
+    .yes{
+        background:pink;
+    }
+
+    .yes:hover{
+        transform:scale(1.1);
+    }
+
+    .no{
+        background:#4da6ff;
+    }
+
+    .no:hover{
+        transform:scale(1.1);
+    }
+
+    #result{
+        margin-top:20px;
+        font-size:20px;
+        font-weight:bold;
+        color:#444;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Hari Bahagiaku</h1>
+    <p>Maukah kamu membuat hari ini jadi lebih bahagia?</p>
+
+    <button class="yes" onclick="pilihYes()">Yes</button>
+    <button class="no" onclick="pilihNo()">No</button>
+
+    <div id="result"></div>
+</div>
+
+<script>
+function pilihYes(){
+    document.getElementById("result").innerHTML =
+    "💖 Yeay! Hari ini jadi penuh senyuman dan kebahagiaan 💖";
+}
+
+function pilihNo(){
+    document.getElementById("result").innerHTML =
+    "😢 Yahh... tapi gapapa, aku akan coba lagi besok 😢";
+}
+</script>
+
+</body>
+</html>
